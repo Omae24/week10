@@ -1,0 +1,15 @@
+# Secrets - never commit these
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated reports/logs (regenerated on each run - keep repo clean)
+reports/*.md
+logs/*.log
+
+# OS
+.DS_Store

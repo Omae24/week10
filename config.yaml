@@ -1,0 +1,31 @@
+# Ops Data Guardian - validation configuration
+# Adjust these thresholds to match your operational data without touching code.
+
+required_columns:
+  - date
+  - region
+  - order_id
+  - units_sold
+  - revenue
+  - status
+
+numeric_columns:
+  units_sold:
+    min: 0
+    max: 100000
+  revenue:
+    min: 0
+    max: 1000000
+
+allowed_status_values:
+  - completed
+  - pending
+  - cancelled
+  - refunded
+
+max_data_age_days: 2
+
+duplicate_check_columns:
+  - date
+  - region
+  - order_id
